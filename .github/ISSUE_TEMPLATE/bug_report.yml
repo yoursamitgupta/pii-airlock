@@ -1,0 +1,24 @@
+name: Bug report
+description: Report something that is not working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran, expected vs. actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of the --version flag or package version
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python / Node version
+  - type: markdown
+    attributes:
+      value: "Please do not paste real secrets or personal data. For security issues see SECURITY.md."

@@ -27,7 +27,7 @@
 ## Reporting a Vulnerability
 
 Please **do not** open a public GitHub issue for security vulnerabilities.
-Email security reports privately to **security@amitgupta.dev** (or use GitHub Private Vulnerability Reporting) with:
+Email security reports privately to **amitgupta.tci@gmail.com** (or use GitHub Private Vulnerability Reporting) with:
 - A minimal reproduction payload (without real customer PII)
 - Expected vs. observed behavior
 - Affected version (`pii-airlock --version`)
