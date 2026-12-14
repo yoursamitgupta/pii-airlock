@@ -1,0 +1,10 @@
+services:
+  pii-airlock:
+    build: .
+    image: pii-airlock:0.1.0
+    ports:
+      - "8080:8080"
+    environment:
+      AIRLOCK_UPSTREAM_URL: ${AIRLOCK_UPSTREAM_URL:-https://api.openai.com/v1}
+    command: ["serve", "--host", "0.0.0.0", "--port", "8080", "--ttl", "300"]
+    restart: unless-stopped

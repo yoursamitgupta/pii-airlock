@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "tool": "pii-airlock",
+  "version": "0.1.0",
+  "timestamp_utc": "2026-12-13T18:45:55.251498+00:00",
+  "duration_ms": 229.234,
+  "status": "ok",
+  "metrics": {
+    "benchmarks": [
+      {
+        "profile": "Small (~160 B, 5 entities)",
+        "bytes": 143,
+        "entities": 5,
+        "sanitize_median_ms": 0.018,
+        "rehydrate_median_ms": 0.001,
+        "total_p95_ms": 0.023
+      },
+      {
+        "profile": "Medium (~1.6 KB, 50 entities)",
+        "bytes": 1439,
+        "entities": 50,
+        "sanitize_median_ms": 0.167,
+        "rehydrate_median_ms": 0.01,
+        "total_p95_ms": 0.458
+      },
+      {
+        "profile": "Large (~8.0 KB, 250 entities)",
+        "bytes": 7199,
+        "entities": 250,
+        "sanitize_median_ms": 0.83,
+        "rehydrate_median_ms": 0.045,
+        "total_p95_ms": 0.946
+      }
+    ]
+  }
+}
