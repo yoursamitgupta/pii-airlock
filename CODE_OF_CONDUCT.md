@@ -9,4 +9,4 @@ regardless of background or experience level. This project follows the spirit of
 - No harassment, discrimination, personal attacks, or publishing others' private information.
 
 Maintainers may remove comments, commits, or contributions that violate this Code of Conduct.
-Report unacceptable behavior privately to **amitgupta.tci@gmail.com**. Reports are handled confidentially.
+Report unacceptable behavior privately to **32707843+yoursamitgupta@users.noreply.github.com**. Reports are handled confidentially.
